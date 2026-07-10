@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Stopwatch/static/css/main.8cbdf600.css",
+    "main.js": "/Stopwatch/static/js/main.7b4b6a99.js",
+    "index.html": "/Stopwatch/index.html",
+    "main.8cbdf600.css.map": "/Stopwatch/static/css/main.8cbdf600.css.map",
+    "main.7b4b6a99.js.map": "/Stopwatch/static/js/main.7b4b6a99.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.8cbdf600.css",
+    "static/js/main.7b4b6a99.js"
+  ]
+}
